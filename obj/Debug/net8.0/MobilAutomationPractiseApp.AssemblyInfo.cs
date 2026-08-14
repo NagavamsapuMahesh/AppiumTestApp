@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MobilAutomationPractiseApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51014f393cf613b387e9cd20f041f810a9ffa7f7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7602f214532bc10d4480346b00859216a64ad1b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MobilAutomationPractiseApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MobilAutomationPractiseApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

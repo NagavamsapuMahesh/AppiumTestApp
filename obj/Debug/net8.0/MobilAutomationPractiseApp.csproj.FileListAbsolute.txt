@@ -107,3 +107,4 @@ D:\MyProjects\AppiumPractiseProject\MobilAutomationPractiseApp\obj\Debug\net8.0\
 D:\MyProjects\AppiumPractiseProject\MobilAutomationPractiseApp\obj\Debug\net8.0\MobilAutomationPractiseApp.pdb
 D:\MyProjects\AppiumPractiseProject\MobilAutomationPractiseApp\obj\Debug\net8.0\MobilAutomationPractiseApp.genruntimeconfig.cache
 D:\MyProjects\AppiumPractiseProject\MobilAutomationPractiseApp\obj\Debug\net8.0\ref\MobilAutomationPractiseApp.dll
+D:\MyProjects\AppiumPractiseProject\MobilAutomationPractiseApp\obj\Debug\net8.0\MobilAutomationPractiseApp.sourcelink.json
